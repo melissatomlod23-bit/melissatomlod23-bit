@@ -1,16 +1,21 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Melissa Tomlod</h1>
+<h3 align="center">A passionate frontend developer from Philippines</h3>
 
-<!--
-**melissatomlod23-bit/melissatomlod23-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Front-End Developer passionate about creating responsive, clean, and user-friendly web applications.</h3>
 
-Here are some ideas to get you started:
+## Tech
+HTML • CSS • JavaScript • React • Laravel • Bootstrap • Node.js • Express • MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working On
+- Improving JavaScript skills
+- Building full-stack projects
+- Learning modern web development
+
+## Projects
+- OFW Management System
+- JobConnections Website
+- Energy Monitoring System
+
+## Contact
+- GitHub: (https://github.com/melissatomlod23-bit)
+- LinkedIn: www.linkedin.com/in/melissa-tomlod-594664327
