@@ -17,5 +17,5 @@ HTML • CSS • JavaScript • React • Laravel • Bootstrap • Node.js • 
 - Energy Monitoring System
 
 ## Contact
-- GitHub: (https://github.com/melissatomlod23-bit)
+- GitHub: https://github.com/melissatomlod23-bit
 - LinkedIn: www.linkedin.com/in/melissa-tomlod-594664327
